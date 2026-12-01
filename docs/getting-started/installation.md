@@ -21,7 +21,7 @@ Use that for **production runs** and skip this page; see [Building and Running Y
 DMR needs two things: its **dependencies** (a specific build of Open MPI with external OpenPMIX and PRRTE) and **DMR itself**. Once both are in place, compiling and launching your application is covered in [Building and Running Your Application](building-and-running).
 
 :::caution[Unreleased PMIx and PRRTE]
-DMR 3.0.0-alpha.1 requires the latest PMIx and PRRTE masters, no older than PMIx `be4c8ef` and PRRTE `c2cc759`. These requirements may change during the alpha.
+These docs track the latest DMR 3.0.0 alpha. It requires the latest PMIx and PRRTE masters, no older than PMIx `be4c8ef` and PRRTE `c2cc759`. These requirements may change between alphas.
 :::
 
 ## 1. Get the dependencies
