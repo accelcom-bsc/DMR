@@ -24,9 +24,16 @@ const features = [
 
 const news = [
   {
+    date: 'December 2026',
+    title: 'FGCS Editor’s Choice Paper (Fall 2026)',
+    description: 'Entitled "Resource optimization with MPI process malleability for dynamic workloads in HPC clusters".',
+    link: 'https://doi.org/10.1016/j.future.2025.107949',
+  },
+  {
     date: 'September 2026',
     title: 'Published paper in FGCS',
-    description: 'Entitled: "A test taxonomy and continuous integration ecosystem for dynamic resource management in HPC: https://doi.org/10.1016/j.future.2026.108767".',
+    description: 'Entitled: "A test taxonomy and continuous integration ecosystem for dynamic resource management in HPC".',
+    link: 'https://doi.org/10.1016/j.future.2026.108767".',
   },
   {
     date: 'August 2026',
